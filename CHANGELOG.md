@@ -4,6 +4,8 @@ Each release's page on GitHub has its notes and measurements. See [the 1.0.0 rel
 
 ## Unreleased
 
+- Qwen4 Metal: restrict exact wide-load dense projections to aligned batches of 1–4 rows; larger batches retain main's tiled path (#6547).
+
 - tools/quality_receipt: collect an arm along the reference continuation (part 2 of 3): launches the server on a private socket, stops it on any interrupt, and records hashed model IDs.
 
 - server: the Ollama GET /api/show test looks for a 501 status line, not the digits anywhere in the reply, so a random id can no longer fail it.
